@@ -1,6 +1,6 @@
 # Welcome to the PHP-Usergroup Slack
 
-Send people to https://php.ug/slackinvite to get an invite
+Send people to https://php.ug/slackinvite to get an invite.
 
 ## Curated Channel-List
 
