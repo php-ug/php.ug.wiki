@@ -2,6 +2,8 @@
 
 Send people to https://php.ug/slackinvite to get an invite.
 
+And go to https://slack.php.ug to connect to the slack
+
 ## Curated Channel-List
 
 * [#general](https://phpug.slack.com/messages/general) The general PHP-Channel. 
