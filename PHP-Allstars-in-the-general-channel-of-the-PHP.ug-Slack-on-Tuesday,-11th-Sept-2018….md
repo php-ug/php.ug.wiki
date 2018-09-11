@@ -1,3 +1,5 @@
+# PHPug rhapsody v 0.0.1 (thanks sakaruk)
+
 Frederick Vanbrabant [10:26]
 "we don't have time to implement integration tests, we have too much work with all the bugs in kaban atm"
 
